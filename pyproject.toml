@@ -1,0 +1,20 @@
+[project]
+name = "config-printer"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "V1nic1us",email = "marcusvinicius.mds16@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyqt6 (>=6.9.1,<7.0.0)",
+    "pycups (>=2.0.4,<3.0.0) ; sys_platform == \"linux\"",
+    "pywin32 (>=311,<312) ; sys_platform == \"win32\""
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
